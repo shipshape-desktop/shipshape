@@ -82,11 +82,11 @@ Dock, right-click its Dock icon while it's open, then Options › Keep in Dock.
 ## If macOS asks for permission
 
 When you first use files in Documents, Downloads or on your Desktop, macOS
-may ask whether **Shipshape** or **python3** may open that folder. Python is
-the part inside the app that does the work. Click **Allow**.
+may ask whether **Shipshape** or **ShipshapeApp** may open that folder.
+ShipshapeApp is the part inside the app that does the work. Click **Allow**.
 
 If you clicked Don't Allow by mistake: System Settings › Privacy & Security ›
-Files and Folders, find Shipshape or python3, turn the folder on, then quit
+Files and Folders, find Shipshape or ShipshapeApp, turn the folder on, then quit
 and reopen Shipshape.
 
 ## Optional extras
@@ -119,6 +119,9 @@ double-click do it, click the file, press ⌘I, choose Shipshape under **Open
 with**, then **Change All**. Do it once for STL and once for 3MF.
 
 ## Update it
+
+Updating from 1.2 or earlier? Save any open Canvas flow first: one that isn't
+saved doesn't come across.
 
 1. Quit Shipshape (⌘Q).
 2. [Download the newest Shipshape.dmg](https://github.com/shipshape-desktop/shipshape/releases/latest/download/Shipshape.dmg)
