@@ -112,6 +112,12 @@ brew install llama.cpp
 
 Then click **Check again** in Subtitles.
 
+## Open 3D files with it
+
+Right-click an STL or 3MF file and choose Open With › Shipshape. To make a
+double-click do it, click the file, press ⌘I, choose Shipshape under **Open
+with**, then **Change All**. Do it once for STL and once for 3MF.
+
 ## Update it
 
 1. Quit Shipshape (⌘Q).
@@ -170,7 +176,7 @@ put that folder in the Trash. Keep it if you might install Shipshape again.
 | Split & Merge | Split files up or join them together |
 | Disk Viewer | See what's filling your disk |
 | Find Duplicates | Find files you have more than once |
-| Inspector | See everything a file says about itself |
+| Inspector | Look at 3D models (STL, OBJ, 3MF, GLB), camera RAW photos, audio and SVG |
 | Code Editor | Open, edit and tidy code |
 | History | What you've made, and where it went |
 | Settings | How Shipshape looks and works |
